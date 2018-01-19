@@ -10,19 +10,19 @@
 * comment_id
 * created_at_id
 
-### categoryテーブル
+### categoriesテーブル
 * category_id
 * name
 
-### tagテーブル
+### tagsテーブル
 * tag_id
 * name
 
-### channelテーブル
+### channelsテーブル
 * channel_id
 * name
 
-### commentテーブル
+### commentsテーブル
 * comment_id
 * comment
 
