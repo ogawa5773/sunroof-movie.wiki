@@ -4,9 +4,9 @@
 * title
 * description
 * views
+* channel
 * category_id
 * tag_id
-* channel_id
 * created_at_id
 
 ### categoriesテーブル
@@ -16,10 +16,6 @@
 ### tagsテーブル
 * id
 * video_id
-* name
-
-### channelsテーブル
-* id
 * name
 
 ### commentsテーブル
