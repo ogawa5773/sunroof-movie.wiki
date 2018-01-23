@@ -1,31 +1,35 @@
 ### videosテーブル
-* id 
-* url
-* title
-* description
-* views
-* channel
-* category_id
-* tag_id
-* created_at_id
+ 
+カラム名      | 型      | デフォルト | null  | 補足
+--------------|---------|------------|-------|-----
+id | integer | -   | false | 1
+url   | varchar | -          | false | "sunroof-movie/video/1"
+title   | varchar | -          | false |"Audy S1"
+description   | text | -          | false |"Audy　S1の異次元の走りを刮目せよ。"
+views   | integer | -          | false |500000
+channel   | varchar | -          | false |"Audy公式チャンネル"
+category_id | integer | -          | false |1
+tag_id   | integer | -          | false |1
 
 ### categoriesテーブル
-* id
-* name
+カラム名      | 型      | デフォルト | null  | 補足
+--------------|---------|------------|-------|-----
+id | integer | -   | false |1
+name   | varchar | -          | false |"PV・CM"
 
 ### tagsテーブル
-* id
-* video_id
-* name
+カラム名      | 型      | デフォルト | null  | 補足
+--------------|---------|------------|-------|-----
+id | integer | -   | false |1
+video_id   | integer | -          | false |1
+name   | varchar | -          | false |"Audy"
 
 ### commentsテーブル
-* id
-* video_id
-* comment
-
-### created_atテーブル
-* id
-* date 
+カラム名      | 型      | デフォルト | null  | 補足
+--------------|---------|------------|-------|-----
+id | integer | -   | false |1
+video_id   | integer | -          | false |1
+comment   | varchar | -          | true |"Audyハンパねえ"
 
 ***
 
@@ -33,3 +37,4 @@
 * https://qiita.com/te2u/items/78069eefc7f12253a3ee
 * https://qiita.com/tor_2085/items/5ddde3062a4a547fb423
 * データベース、文字の検索は遅く数字の検索が最適。
+* id created_at update_atカラムは自動で入る(railsは)。
