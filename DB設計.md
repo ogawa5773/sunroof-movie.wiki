@@ -38,3 +38,4 @@ comment   | varchar | -          | true |"Audyハンパねえ"
 * https://qiita.com/tor_2085/items/5ddde3062a4a547fb423
 * データベース、文字の検索は遅く数字の検索が最適。
 * id created_at update_atカラムは自動で入る(railsは)。
+* （データ型）http://mysql.akarukutanoshiku.com/category5/entry21.html
