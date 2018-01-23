@@ -15,6 +15,7 @@
 
 ### tagsテーブル
 * id
+* video_id
 * name
 
 ### channelsテーブル
@@ -22,6 +23,7 @@
 * name
 
 ### commentsテーブル
+* id
 * video_id
 * comment
 
