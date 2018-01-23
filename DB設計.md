@@ -7,27 +7,26 @@
 * category_id
 * tag_id
 * channel_id
-* comment_id
 * created_at_id
 
 ### categoriesテーブル
-* category_id
+* id
 * name
 
 ### tagsテーブル
-* tag_id
+* id
 * name
 
 ### channelsテーブル
-* channel_id
+* id
 * name
 
 ### commentsテーブル
-* comment_id
+* video_id
 * comment
 
 ### created_atテーブル
-* created_at_id
+* id
 * date 
 
 ***
