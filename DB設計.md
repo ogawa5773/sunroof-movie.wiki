@@ -9,7 +9,6 @@ description   | text | -          | false |"Audy S1の異次元の走りを刮�
 views   | integer | -          | false |500000
 channel   | varchar | -          | false |"Audy公式チャンネル"
 category_id | integer | -          | false |1
-tag_id   | integer | -          | false |1
 
 ### categoriesテーブル
 カラム名      | 型      | デフォルト | null  | 補足
