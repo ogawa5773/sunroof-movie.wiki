@@ -10,6 +10,14 @@ views   | integer | -          | false |500000
 channel   | varchar | -          | false |"Audy公式チャンネル"
 category_id | integer | -          | false |1
 
+### videos_tagsテーブル
+カラム名      | 型      | デフォルト | null  | 補足
+--------------|---------|------------|-------|-----
+id | integer | -   | false |1
+video_id | integer | -   | false |1
+tag_id | integer | -   | false |1
+
+
 ### categoriesテーブル
 カラム名      | 型      | デフォルト | null  | 補足
 --------------|---------|------------|-------|-----
@@ -20,7 +28,6 @@ name   | varchar | -          | false |"PV・CM"
 カラム名      | 型      | デフォルト | null  | 補足
 --------------|---------|------------|-------|-----
 id | integer | -   | false |1
-video_id   | integer | -          | false |1
 name   | varchar | -          | false |"Audy"
 
 ### commentsテーブル
