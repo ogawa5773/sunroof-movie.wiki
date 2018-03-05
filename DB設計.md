@@ -7,6 +7,7 @@ url   | varchar | -          | false | "https://www.youtube.com/watch?v=yrGxnfAV
 title   | varchar | -          | false |"Audy S1"
 description   | text | -          | false |"Audy S1の異次元の走りを刮目せよ。"
 views   | integer | -          | false |500000
+tag   | array | -          | false |["アウディ", "A8", "アウディ A8"]
 channel   | varchar | -          | false |"Audy公式チャンネル"
 category_id | integer | -          | false |1
 
@@ -24,11 +25,6 @@ tag_id | integer | -   | false |1
 id | integer | -   | false |1
 name   | varchar | -          | false |"PV・CM"
 
-### tagsテーブル
-カラム名      | 型      | デフォルト | null  | 補足
---------------|---------|------------|-------|-----
-id | integer | -   | false |1
-name   | varchar | -          | false |"Audy"
 
 ### commentsテーブル
 カラム名      | 型      | デフォルト | null  | 補足
