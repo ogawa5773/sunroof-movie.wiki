@@ -9,7 +9,7 @@ description   | text | -          | false |"Audy S1の異次元の走りを刮�
 views   | integer | -          | false |500000
 tag   | array | -          | false |["アウディ", "A8", "アウディ A8"]
 channel   | varchar | -          | false |"Audy公式チャンネル"
-category_id | integer | -          | false |1
+category | varchar | -          | false |"PV・CM"
 
 
 ### commentsテーブル
