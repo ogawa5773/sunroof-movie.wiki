@@ -16,7 +16,7 @@ category_id | integer | -          | false |1
 --------------|---------|------------|-------|-----
 id | integer | -   | false |1
 video_id | integer | -   | false |1
-tag_id | integer | -   | false |1
+tag_name | verchar | -   | false |"アウディ"
 
 
 ### categoriesテーブル
