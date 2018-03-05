@@ -12,13 +12,6 @@ channel   | varchar | -          | false |"Audy公式チャンネル"
 category_id | integer | -          | false |1
 
 
-### categoriesテーブル
-カラム名      | 型      | デフォルト | null  | 補足
---------------|---------|------------|-------|-----
-id | integer | -   | false |1
-name   | varchar | -          | false |"PV・CM"
-
-
 ### commentsテーブル
 カラム名      | 型      | デフォルト | null  | 補足
 --------------|---------|------------|-------|-----
