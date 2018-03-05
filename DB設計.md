@@ -11,13 +11,6 @@ tag   | array | -          | false |["アウディ", "A8", "アウディ A8"]
 channel   | varchar | -          | false |"Audy公式チャンネル"
 category_id | integer | -          | false |1
 
-### videos_tagsテーブル
-カラム名      | 型      | デフォルト | null  | 補足
---------------|---------|------------|-------|-----
-id | integer | -   | false |1
-video_id | integer | -   | false |1
-tag_name | verchar | -   | false |"アウディ"
-
 
 ### categoriesテーブル
 カラム名      | 型      | デフォルト | null  | 補足
